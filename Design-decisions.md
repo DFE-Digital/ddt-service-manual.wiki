@@ -1,4 +1,4 @@
 
 ## Content types
 
-Single page guides - **Rejected**
+[Single page guides](https://github.com/DFE-Digital/ddt-service-manual/wiki/Single-page-guides) - **Rejected**
