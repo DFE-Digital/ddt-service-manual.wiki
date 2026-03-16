@@ -4,7 +4,7 @@ For our MVP, we'll use this space to document design decisions and content princ
 
 ### Design documentation
 
-[Content principles]()
+[Content principles](https://github.com/DFE-Digital/ddt-service-manual/wiki/Content-principles)
 
 
 [Design decisions](https://github.com/DFE-Digital/ddt-service-manual/wiki/Design-decisions)
