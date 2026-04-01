@@ -2,7 +2,14 @@
 
 We write content so that anyone can understand it, regardless of their experience or background. This includes people who are new to DDaT in DfE, as well as experienced colleagues.
 
-Our content is led by user needs. Following GDS guidance and the DfE plain language standard, we use clear and simple language wherever possible. When evidence shows that users need specific terminology — including [technical terms](https://www.gov.uk/guidance/content-design/writing-for-gov-uk) — we use it and explain it.
+All content is led by user needs. In line with [GDS guidance](https://www.gov.uk/guidance/content-design/writing-for-gov-uk) and the [DfE plain language standard](https://standards.education.gov.uk/standard/plain-language), we use clear, simple language wherever possible. When evidence shows that users need specific terminology — including technical terms — we use it and explain it.
+
+When we create technical guidance for specialist roles, we follow GDS guidance on writing for specialist audiences. This includes:
+
+- tagging the content with the appropriate technical‑profession role tag, so it can be easily found by the people who need it
+- providing an accessible summary at the start of each piece of technical guidance, written in plain English, so non‑specialists and less‑experienced colleagues can understand what the guidance covers and when they might need it
+
+This approach ensures our content remains inclusive, accurate and usable for all audiences, without compromising on the level of detail needed by specialists. — we use it and explain it.
 
 ## 2. Use the active voice
 
