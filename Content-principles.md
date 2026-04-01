@@ -1,15 +1,17 @@
-## 1. Everyone should be able to understand the content
+## 1. Make content easy for everyone to understand
 
-We write content so that anyone can understand it. This includes people who are new to DDaT in DfE, as well as experienced colleagues.
+We write content so that anyone can understand it, whether they're new to DDaT in DfE, or an experienced colleague.
 
-All content is led by user needs. In line with [GDS guidance](https://www.gov.uk/guidance/content-design/writing-for-gov-uk) and the [DfE plain language standard](https://standards.education.gov.uk/standard/plain-language), we use clear, simple language wherever possible. 
+In line with [GDS guidance](https://www.gov.uk/guidance/content-design/writing-for-gov-uk) and the [DfE plain language standard](https://standards.education.gov.uk/standard/plain-language), we use clear, simple language that meets user needs. 
 
-We tag all content with profession tags, so it can be easily found by the people who need it.
+## 2. Make specialist guidance findable and accessible
 
-For DfE technical guidance for specialist roles, we:
+We tag content with the correct profession tags, so users can find what they need.
+
+For DfE technical guidance aimed at specialists, we:
 
 - tag the content with the appropriate technical‑profession role tag
-- provide an accessible summary at the start of each piece of technical guidance, written in plain English, so non‑specialists and less‑experienced colleagues can understand what the guidance covers and when they might need it
+- start with a short, plain-English summary at the start of each piece that explains what the guidance covers and who it's for
 
 This approach ensures our content remains inclusive, accurate and usable for all audiences, without compromising on the level of detail needed by specialists. 
 
