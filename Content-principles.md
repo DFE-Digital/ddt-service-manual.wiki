@@ -1,6 +1,6 @@
 ## 1. Make content easy for everyone to understand
 
-We write content so that anyone can understand it, whether they're new to DDaT in DfE, or an experienced colleague.
+We write content so that anyone can understand it, whether they're new to DDaT in DfE, or are an experienced colleague.
 
 In line with [GDS guidance](https://www.gov.uk/guidance/content-design/writing-for-gov-uk) and the [DfE plain language standard](https://standards.education.gov.uk/standard/plain-language), we use clear, simple language that meets user needs. 
 
