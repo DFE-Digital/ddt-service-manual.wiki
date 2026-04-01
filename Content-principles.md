@@ -6,7 +6,7 @@ In line with [GDS guidance](https://www.gov.uk/guidance/content-design/writing-f
 
 ## 2. Make specialist guidance findable and accessible
 
-We tag content with the correct profession tags, so users can find what they need.
+We tag content with the relevant profession tags, so users can find what they need.
 
 For DfE technical guidance aimed at specialists, we:
 
