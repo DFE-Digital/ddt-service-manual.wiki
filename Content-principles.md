@@ -13,7 +13,7 @@ For DfE technical guidance aimed at specialists, we:
 - tag the content with the appropriate technical‑profession role tag
 - add a short, plain-English summary at the start of each page, that explains what the guidance covers and who it's for
 
-This approach ensures our content remains inclusive, accurate and usable for all audiences, without compromising on the level of detail needed by specialists. 
+This approach means content remains inclusive, accurate and usable for all users, without compromising on the level of detail needed by specialists. 
 
 ## 3. Use the active voice
 
