@@ -9,7 +9,7 @@ For DfE technical guidance for specialist roles, we:
 - tag the content with the appropriate technical‑profession role tag, so it can be easily found by the people who need it
 - provide an accessible summary at the start of each piece of technical guidance, written in plain English, so non‑specialists and less‑experienced colleagues can understand what the guidance covers and when they might need it
 
-This approach ensures our content remains inclusive, accurate and usable for all audiences, without compromising on the level of detail needed by specialists. — we use it and explain it.
+This approach ensures our content remains inclusive, accurate and usable for all audiences, without compromising on the level of detail needed by specialists. 
 
 ## 2. Use the active voice
 
