@@ -4,9 +4,11 @@ We write content so that anyone can understand it. This includes people who are 
 
 All content is led by user needs. In line with [GDS guidance](https://www.gov.uk/guidance/content-design/writing-for-gov-uk) and the [DfE plain language standard](https://standards.education.gov.uk/standard/plain-language), we use clear, simple language wherever possible. 
 
+We tag all content with profession tags, so it can be easily found by the people who need it.
+
 For DfE technical guidance for specialist roles, we:
 
-- tag the content with the appropriate technical‑profession role tag, so it can be easily found by the people who need it
+- tag the content with the appropriate technical‑profession role tag
 - provide an accessible summary at the start of each piece of technical guidance, written in plain English, so non‑specialists and less‑experienced colleagues can understand what the guidance covers and when they might need it
 
 This approach ensures our content remains inclusive, accurate and usable for all audiences, without compromising on the level of detail needed by specialists. 
