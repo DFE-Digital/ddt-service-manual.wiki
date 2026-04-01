@@ -11,7 +11,7 @@ We tag content with the relevant profession tags, so users can find what they ne
 For DfE technical guidance aimed at specialists, we:
 
 - tag the content with the appropriate technical‑profession role tag
-- add a short, plain-English summary at the start of each piece that explains what the guidance covers and who it's for
+- add a short, plain-English summary at the start of each page, that explains what the guidance covers and who it's for
 
 This approach ensures our content remains inclusive, accurate and usable for all audiences, without compromising on the level of detail needed by specialists. 
 
