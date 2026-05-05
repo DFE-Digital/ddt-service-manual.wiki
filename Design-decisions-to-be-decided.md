@@ -9,7 +9,28 @@ Following a [design crit](https://lucid.app/lucidspark/67497970-977e-4f2e-b886-6
 
 <img width="556" height="270" alt="image" src="https://github.com/user-attachments/assets/3a4906d4-6a34-4cb5-85b3-7884ccfa0dd8" />
 
-Discuss:
+Discuss as ucd:
 - need
 - reason for keeping
 - next step
+
+### 2. Pattern for Related guidance
+
+<img width="963" height="600" alt="image" src="https://github.com/user-attachments/assets/280c2c5b-955e-425c-b554-e174eefc57db" />
+
+Discuss as ucd:
+- need
+- when and what in each section, for example, in assurance
+- when to link out to relevant services, for example, Service assessment service
+
+
+### 3. Review download pattern
+
+<img width="1544" height="869" alt="image" src="https://github.com/user-attachments/assets/9400f9a8-5e16-4e94-9938-607b465618b6" />
+
+
+Discuss as ucd:
+- is this pattern correct, JL questioning if this is a standard pattern
+- does file decription need editing
+- is [pensions investment review](https://www.gov.uk/government/publications/pensions-investment-review-final-report) a good example of a download
+- agree any changes to be made
