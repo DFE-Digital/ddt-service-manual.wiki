@@ -34,3 +34,16 @@ Discuss as ucd:
 - does file decription need editing
 - is [pensions investment review](https://www.gov.uk/government/publications/pensions-investment-review-final-report) a good example of a download
 - agree any changes to be made
+
+
+### 4. Could save and other icons have visible labels
+
+Accessibility challenge - not sure people would know what these mean.
+
+<img width="585" height="304" alt="image" src="https://github.com/user-attachments/assets/ff514ebb-bd7d-4b2c-8f8e-c98a48e5195c" />
+
+
+Discuss as ude:
+- are icons accessible
+- can use visible labels
+
