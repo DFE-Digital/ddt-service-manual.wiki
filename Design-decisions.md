@@ -6,4 +6,4 @@
 
 ## Decision decisions in progress
 
-[Design decisions in discussion]()
+[Design decisions in discussion](https://github.com/DFE-Digital/ddt-service-manual/wiki/Design-decisions-to-be-decided)
