@@ -4,6 +4,6 @@
 [Single page guides](https://github.com/DFE-Digital/ddt-service-manual/wiki/Single-page-guides) - **Rejected**
 
 
-## Decision decisions in progress
+## Decision decisions to be decided
 
 [Design decisions in discussion](https://github.com/DFE-Digital/ddt-service-manual/wiki/Design-decisions-to-be-decided)
