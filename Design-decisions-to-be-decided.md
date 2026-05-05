@@ -5,7 +5,7 @@ Following a [design crit](https://lucid.app/lucidspark/67497970-977e-4f2e-b886-6
 
 ## Design challenges
 
-### Save and share option
+### 1. Save and share option
 
 <img width="556" height="270" alt="image" src="https://github.com/user-attachments/assets/3a4906d4-6a34-4cb5-85b3-7884ccfa0dd8" />
 
