@@ -65,7 +65,10 @@ Agree as ucd:
 Screengrab:
 
 <img width="431" height="298" alt="image" src="https://github.com/user-attachments/assets/7a168d9c-6447-47d4-9fe3-0537658b65ec" />
-<img width="431" height="298" alt="image" src="https://github.com/user-attachments/assets/7a168d9c-6447-47d4-9fe3-0537658b65ec" />
+
+Agree as ucd:
+- accessibility
+- any changes
 
 
 
