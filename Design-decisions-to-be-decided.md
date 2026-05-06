@@ -60,5 +60,14 @@ Agree as ucd:
 - also, should there be a view of all content for that content owner, if user selects content owner link?
 
 
+### 6. Review and agree filter pattern for 'Filter by area' for standards
+
+Screengrab:
+
+<img width="431" height="298" alt="image" src="https://github.com/user-attachments/assets/7a168d9c-6447-47d4-9fe3-0537658b65ec" />
+<img width="431" height="298" alt="image" src="https://github.com/user-attachments/assets/7a168d9c-6447-47d4-9fe3-0537658b65ec" />
+
+
+
 
 
