@@ -57,10 +57,8 @@ In the frontend, content owner is not visible on all detailed guides or collecti
 Agree as ucd:
 - which pages need a content owner
 - are there exceptions
-- also, should there be a view of all content for that content owner?
+- also, should there be a view of all content for that content owner, if user selects content owner link?
 
-[Screengrab of question](
-<img width="814" height="285" alt="image" src="https://github.com/user-attachments/assets/2f33d40a-8ee8-403f-936f-7b1653b2ddac" />
-)
+
 
 
