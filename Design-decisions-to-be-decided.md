@@ -43,7 +43,20 @@ Accessibility challenge - not sure people would know what these mean.
 <img width="585" height="304" alt="image" src="https://github.com/user-attachments/assets/ff514ebb-bd7d-4b2c-8f8e-c98a48e5195c" />
 
 
-Discuss as ude:
+Discuss as ucd:
 - are icons accessible
 - can use visible labels
+
+### 5. Pattern for when show content owners
+In Strapi we show content owners on:
+- Detailed guide level
+- Collection level
+
+In the frontend, content owner is not visible on all detailed guides or collections.
+
+Agree as ucd:
+- which pages need a content owner
+- are there exceptions
+
+
 
