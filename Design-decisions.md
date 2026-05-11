@@ -10,6 +10,6 @@
 [Content owners](https://github.com/DFE-Digital/ddt-service-manual/wiki/Content-owners)
 
 
-## Decision decisions to be decided
+## Design decisions to be agreed
 
 [Design decisions in discussion](https://github.com/DFE-Digital/ddt-service-manual/wiki/Design-decisions-to-be-decided)
