@@ -62,6 +62,9 @@ Screengrab:
 - are icons accessible
 - can use visible labels
 
+
+Action: changed to service nav till do IA.
+
 ### 5. Pattern for when show content owners
 
 In Strapi we show content owners on:
