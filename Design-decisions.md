@@ -3,6 +3,8 @@
 
 [Single page guides](https://github.com/DFE-Digital/ddt-service-manual/wiki/Single-page-guides) - **Rejected**
 
+[Share option](https://github.com/DFE-Digital/ddt-service-manual/wiki/Share-option)- **Rejected**
+
 
 ## Decision decisions to be decided
 
