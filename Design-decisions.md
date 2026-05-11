@@ -5,6 +5,10 @@
 
 [Share option](https://github.com/DFE-Digital/ddt-service-manual/wiki/Share-option) - **Rejected**
 
+## Content patterns
+
+[Content owners]
+
 
 ## Decision decisions to be decided
 
