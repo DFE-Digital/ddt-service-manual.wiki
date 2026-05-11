@@ -17,6 +17,8 @@ Screengrab:
 - reason for keeping
 - next step
 
+Decision: delete all but save.
+
 
 ### 2. Pattern for Related guidance
 
