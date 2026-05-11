@@ -7,7 +7,7 @@
 
 ## Content patterns
 
-[Content owners]
+[Content owners](https://github.com/DFE-Digital/ddt-service-manual/wiki/Content-owners)
 
 
 ## Decision decisions to be decided
