@@ -87,6 +87,18 @@ Screengrab:
 - any changes
 
 
+### 7. Add product manual to Homepage
+
+Screengrab: 
+<img width="1353" height="591" alt="image" src="https://github.com/user-attachments/assets/70224f92-3951-4072-8501-5dd6a7fbb5df" />
+
+
+#### Discuss as ucd
+
+- add a card for product manual to homepage
+- agree what get's added to homepage
+
+
 
 
 
