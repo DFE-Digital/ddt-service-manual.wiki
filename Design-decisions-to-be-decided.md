@@ -5,12 +5,9 @@ Following a [design crit](https://lucid.app/lucidspark/67497970-977e-4f2e-b886-6
 
 ## Design challenges
 
-### 1. 
+### 1. Name of service
 
-Screengrab:
-
-
-#### Discuss as ucd
+We will run a [naming workshop](https://lucid.app/lucidspark/baef75b4-7d19-475e-bfe2-a4099d37766b/edit?invitationId=inv_9a798e93-feca-42e0-a158-c555697d6821&page=0_0#) on Wednesday 17 June
 
 
 
