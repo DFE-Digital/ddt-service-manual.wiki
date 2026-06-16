@@ -11,7 +11,7 @@
 
 ## Naming the service
 
-[Name of service]()
+[Name of service](https://github.com/DFE-Digital/ddt-service-manual/wiki/Name-of-service)
 
 
 ## Design decisions to be agreed
