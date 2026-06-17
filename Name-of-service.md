@@ -4,7 +4,7 @@
 
 'The manual' is a collection of 16 separate pieces of guidance across DDT. Guidance for teams to understand how to deliver services. We wanted to agree a name for the collection, for our service, for our first release on 18 June 2026.
 
-The name needs to be inclusive, actionable, describe what this collection allows users to do.
+The name needed to be inclusive, actionable, and describe what this collection allows users to do.
 
 
 We ran a naming workshop using [this Lucid board](https://lucid.app/lucidspark/baef75b4-7d19-475e-bfe2-a4099d37766b/edit?invitationId=inv_9a798e93-feca-42e0-a158-c555697d6821&page=0_0#) with seniors leaders and stakeholders.
