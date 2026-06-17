@@ -2,7 +2,7 @@
 
 ### Initial purpose
 
-'The manual' is a bringing together of 16 separate pieces of guidance across DDT so that teams understand how to deliver services. We wanted to agree a name for the collection, for our service, for our first release on 18 June 2026.
+'The manual' is a collection of 16 separate pieces of guidance across DDT. Guidance for teams to understand how to deliver services. We wanted to agree a name for the collection, for our service, for our first release on 18 June 2026.
 
 The name needs to be inclusive, actionable, describe what this collection allows users to do.
 
