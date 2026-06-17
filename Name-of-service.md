@@ -21,7 +21,7 @@ We looked at:
 ### Decision
 The name of the service is Deliver good DfE services.
 
-The domaain is deliver-good-services.education.gov.uk
+The domain is deliver-good-services.education.gov.uk
 
 ## Screengrabs
 
