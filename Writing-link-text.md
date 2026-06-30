@@ -10,18 +10,18 @@ We keep all links within the same tab unless they open a doc, Teams channel or S
 
 ### Link to SharePoint area
 
-Content to read: link text (opens in new tab, DfE SharePoint users only)
+link text (opens in new tab, DfE SharePoint users only)
 
 ### Link to Word doc
 
-Content: link text (opens in new tab, Word document, DfE SharePoint users only)
+link text (opens in new tab, Word document, DfE SharePoint users only)
 
 
 ### Link to PowerPoint
 
-Content: link text (opens in new tab, PowerPoint, DfE SharePoint users only)
+link text (opens in new tab, PowerPoint, DfE SharePoint users only)
 
 
 ### Link to Teams channel
 
-Content: link to Teams address: link text (opens in new tab, DfE Teams users only)
+link to Teams address: link text (opens in new tab, DfE Teams users only)
