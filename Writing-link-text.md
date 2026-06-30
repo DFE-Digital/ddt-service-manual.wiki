@@ -2,7 +2,7 @@
 
 We follow [GOV.UK link style](https://design-system.service.gov.uk/styles/links/). 
 
-We use this guidance for internal links.
+We use this guidance for internal links. We write links using Markdown.
  
 We keep all links within the same tab unless they open a doc, Teams channel or SharePoint site - these open in a new tab.
 
@@ -10,7 +10,7 @@ We keep all links within the same tab unless they open a doc, Teams channel or S
 
 ### Link to SharePoint area
 
-link text (opens in new tab, DfE SharePoint users only)
+[link text (opens in new tab, DfE SharePoint users only)]{new-tab}
 
 ### Link to Word doc
 
