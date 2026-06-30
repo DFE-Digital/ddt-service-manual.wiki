@@ -13,6 +13,10 @@
 
 [Name of service](https://github.com/DFE-Digital/ddt-service-manual/wiki/Name-of-service)
 
+## Writing link text
+
+[Link text style](https://github.com/DFE-Digital/ddt-service-manual/wiki/Writing-link-text)
+
 
 ## Design decisions to be agreed
 
