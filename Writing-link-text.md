@@ -16,7 +16,6 @@ We keep all links within the same tab unless they open a doc, Teams channel or S
 
 [link text (opens in new tab, Word document, DfE SharePoint users only)](add link){new-tab}
 
-
 ### Link to PowerPoint
 
 [link text (opens in new tab, PowerPoint, DfE SharePoint users only)](add link){new-tab}
@@ -25,3 +24,8 @@ We keep all links within the same tab unless they open a doc, Teams channel or S
 ### Link to Teams channel
 
 [link to Teams address: link text (opens in new tab, DfE Teams users only)](add link){new-tab}
+
+
+## Screengrab of example
+
+<img width="728" height="73" alt="image" src="https://github.com/user-attachments/assets/71816e0b-e773-4398-aaab-5fd9272e370b" />
