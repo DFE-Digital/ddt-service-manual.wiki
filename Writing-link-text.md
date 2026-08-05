@@ -12,10 +12,6 @@ We keep all links within the same tab unless they open a doc, Teams channel or S
 
 [link text (opens in new tab, DfE SharePoint users only)](add link){new-tab}
 
-#### Example
-
-[link text (opens in new tab, DfE SharePoint users only)](link){new-tab}
-
 ### Link to Word doc
 
 [link text (opens in new tab, Word document, DfE SharePoint users only)](add link){new-tab}
