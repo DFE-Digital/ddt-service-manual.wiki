@@ -19,9 +19,13 @@ We looked at:
 [Frame exploring and agreeing the MVP name](https://lucid.app/lucidspark/baef75b4-7d19-475e-bfe2-a4099d37766b/edit?view_items=zts7KIEqjmW5&page=0_0&invitationId=inv_9a798e93-feca-42e0-a158-c555697d6821)
 
 ### Decision
-The name of the service is Deliver good DfE services.
+The MVP name of the service is Deliver good DfE services.
 
 The domain is deliver-good-services.education.gov.uk
+
+### What's next
+
+We will learn how the name is understood by users and whether it works for DDT to cover all the aspects of the manual, as this could change over time.
 
 ## Screengrabs
 
