@@ -1,3 +1,5 @@
+[Principles are under review (opens DfE SharePoint in new link)](https://educationgovuk.sharepoint.com/:w:/r/sites/DesignOps/Shared%20Documents/1.Working/2.Projects/Deliver%20Good%20Services/02%20Design/Accessibility/Content%20principles.docx?d=wdc25cd0fce1749b5b028209765a600fa&csf=1&web=1&e=NAcOkU), before being published in the open on Deliver good DfE services, as part of the publishing workflow.
+
 ## 1. Make content easy for everyone to understand
 
 We write content so that anyone can understand it, whether they're new to DDaT in DfE, or are an experienced colleague.
