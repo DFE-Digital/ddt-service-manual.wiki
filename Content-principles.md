@@ -25,7 +25,7 @@ When our content could benefit users across government, share it with the [GDS s
 
 Guide users to relevant content and consider how it links to other channels, for example, the DfE intranet. 
 Include:
-•	user journeys to relevant DfE intranet pages. For example, the [DDT pages (opens DfE SharePoint in new tab)](https://educationgovuk.sharepoint.com/:u:/r/sites/lvewp00259/SitePages/Home.aspx?d=w93cbe10b9d84484a8ba0f4b39a529bc9&csf=1&web=1&e=rfprvv){new-tab}, [the accessibility hub (opens DfE SharePoint in new tab](https://educationgovuk.sharepoint.com/sites/lvewp00043){new-tab} and search results
+•	user journeys to relevant DfE intranet pages. For example, the [DDT pages (opens in new tab, DfE SharePoint users only)](https://educationgovuk.sharepoint.com/:u:/r/sites/lvewp00259/SitePages/Home.aspx?d=w93cbe10b9d84484a8ba0f4b39a529bc9&csf=1&web=1&e=rfprvv){new-tab}, [the accessibility hub (opens in new tab, DfE SharePoint users only](https://educationgovuk.sharepoint.com/sites/lvewp00043){new-tab} and search results
 •	Include reference or links to specific content in relevant communication points, for example, show and tells, profession community sessions or newsletters 
 •	onboarding new team members
 
