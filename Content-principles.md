@@ -24,10 +24,11 @@ When our content could benefit users across government, share it with the [GDS s
 ## 4. Consider entry points to content across multiple channels
 
 Guide users to relevant content and consider how it links to other channels, for example, the DfE intranet. 
+
 Include:
-•	user journeys to relevant DfE intranet pages. For example, the [DDT pages (DfE SharePoint users only)](https://educationgovuk.sharepoint.com/:u:/r/sites/lvewp00259/SitePages/Home.aspx?d=w93cbe10b9d84484a8ba0f4b39a529bc9&csf=1&web=1&e=rfprvv), [the accessibility hub (DfE SharePoint users only](https://educationgovuk.sharepoint.com/sites/lvewp00043) and search results
-•	Include reference or links to specific content in relevant communication points, for example, show and tells, profession community sessions or newsletters 
-•	onboarding new team members
+- user journeys to relevant DfE intranet pages. For example, the [DDT pages (DfE SharePoint users only)](https://educationgovuk.sharepoint.com/:u:/r/sites/lvewp00259/SitePages/Home.aspx?d=w93cbe10b9d84484a8ba0f4b39a529bc9&csf=1&web=1&e=rfprvv), [the accessibility hub (DfE SharePoint users only](https://educationgovuk.sharepoint.com/sites/lvewp00043) and search results
+- reference or links to specific content in relevant communication points, for example, show and tells, profession community sessions or newsletters 
+- onboarding new team members
 
 ## 5. Publish in the open by default, unless there is a clear reason not to
 
