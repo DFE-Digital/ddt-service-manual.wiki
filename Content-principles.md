@@ -2,31 +2,35 @@
 
 ## 1. Make content easy for everyone to understand
 
-We write content so that anyone can understand it, whether they're new to DDaT in DfE, or are an experienced colleague.
+Write content so that anyone can understand it, whether they're new to DDaT in DfE, or are an experienced colleague.
 
-In line with [GDS guidance](https://www.gov.uk/guidance/content-design/writing-for-gov-uk) and the [DfE plain language standard](https://standards.education.gov.uk/standard/plain-language), we use clear, simple language that meets user needs. 
+In line with [GDS guidance](https://www.gov.uk/guidance/content-design/writing-for-gov-uk) and the [DfE plain language standard](https://standards.education.gov.uk/standard/plain-language), use clear, simple language that meets user needs. 
 
-## 2. Make specialist guidance findable and accessible
+For specialist guidance that needs technical language:
+- explain what technical terms mean the first time you use them 
+- tag guidance with the relevant profession in Strapi, the CMS (content management system), so users can find what they need
 
-We tag content with the relevant profession tags, so users can find what they need.
+## 2. Help users take action
 
-For DfE technical guidance aimed at specialists, we:
+Write content so users can quickly understand what they need to do, when they need to do it and why it matters. Titles and headings should be written in the active voice and focus on clear, verb led actions, for example, Book an assessment or Give feedback on the assessment process. 
 
-- tag the content with the appropriate technical‑profession role tag
-- add a short, plain-English summary at the start of each page, that explains what the guidance covers and who it's for
 
-This approach means content remains inclusive, accurate and usable for all users, without compromising on the level of detail needed by specialists. 
+## 3. Maintain a single source of truth
 
-## 3. Use the active voice
+Do not duplicate guidance that already exists on GOV.UK. Instead, signpost users to the authoritative source. As part of your content workflow, check for relevant GOV.UK guidance before you create or update content.
 
-We write in the active voice and focus on clear, verb‑led actions. This helps users understand what they need to do and when to do it, following GDS guidance.
+When our content could benefit users across government, share it with the [GDS service manual team](https://www.gov.uk/service-manual/communities/contact-the-service-manual-and-service-standard-team) so it can be considered for reuse and improvement centrally.
 
-## 4. Maintain a single source of truth
+## 4. Consider entry points to content across multiple channels
 
-We do not duplicate guidance that already exists on GOV.UK. Instead, we signpost users to the authoritative source. As part of our content workflow, we always check for relevant GOV.UK guidance before creating or updating content.
+Guide users to relevant content and consider how it links to other channels, for example, the DfE intranet. 
+Include:
+•	user journeys to relevant DfE intranet pages. For example, the [DDT pages (opens DfE SharePoint in new tab)](https://educationgovuk.sharepoint.com/:u:/r/sites/lvewp00259/SitePages/Home.aspx?d=w93cbe10b9d84484a8ba0f4b39a529bc9&csf=1&web=1&e=rfprvv){new-tab}, [the accessibility hub (opens DfE SharePoint in new tab](https://educationgovuk.sharepoint.com/sites/lvewp00043){new-tab} and search results
+•	Include reference or links to specific content in relevant communication points, for example, show and tells, profession community sessions or newsletters 
+•	onboarding new team members
 
-When our content could benefit users across government, we share it with the GDS service manual team so it can be considered for reuse and improvement centrally.
+## 5. Publish in the open by default, unless there is a clear reason not to
 
-## 5. We will make the intranet a clear access point to the manual
+Publish reusable guidance openly unless there is a clear reason to restrict it. Follow the content decision framework to decide the best place.
 
-The intranet should guide users to the manual whenever they need to understand what to do and when, as part of delivering digital services in DfE. Relevant intranet pages — including DDaT content, the accessibility hub, and search results — must link to the manual so users can find the correct guidance quickly and easily.
+
