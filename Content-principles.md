@@ -31,6 +31,6 @@ Include:
 
 ## 5. Publish in the open by default, unless there is a clear reason not to
 
-Publish reusable guidance openly unless there is a clear reason to restrict it. Follow the content decision framework to decide the best place.
+Publish reusable guidance openly unless there is a clear reason to restrict it. Follow the [content decision framework (DfE Lucid users only](https://lucid.app/lucidspark/a0f4cf70-67dd-4f42-959c-10ed88ee118d/edit?invitationId=inv_0afa83be-a362-45d1-b1bc-90de4b42d8f0) to decide the best place.
 
 
