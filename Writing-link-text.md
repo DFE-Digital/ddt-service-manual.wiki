@@ -23,7 +23,7 @@ We keep all links within the same tab unless they open a doc, Teams channel or S
 
 ### Link to Teams channel
 
-[link to Teams address: link text (opens in new tab, DfE Teams users only)](add link){new-tab}
+[link to Teams address (opens in new tab, DfE Teams users only)](add link){new-tab}
 
 
 ## Screengrab of example
