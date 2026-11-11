@@ -38,4 +38,4 @@ Publish reusable guidance openly unless there is a clear reason to restrict it. 
 
 Where possible, minimise the number of tasks listed for each area. Group related activities into a single task where appropriate, and link to existing standards or guidance for information about how to complete them.
 
-The What to do when guidance should help users understand what they need to do, when and why, rather than duplicate detailed instructions or requirements covered elsewhere in DfE digital guidance, including the intranet and [Find and use standards](https://standards.education.gov.uk/)
+The What to do when guidance should help users understand what they need to do, when and why, rather than duplicate detailed instructions or requirements covered elsewhere in DfE digital guidance, including the intranet and [Find and use standards](https://standards.education.gov.uk/).
