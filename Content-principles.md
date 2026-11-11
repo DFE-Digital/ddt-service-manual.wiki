@@ -34,4 +34,8 @@ Include:
 
 Publish reusable guidance openly unless there is a clear reason to restrict it. Follow the [content decision framework (DfE Lucid users only](https://lucid.app/lucidspark/a0f4cf70-67dd-4f42-959c-10ed88ee118d/edit?invitationId=inv_0afa83be-a362-45d1-b1bc-90de4b42d8f0) to decide the best place.
 
+## 6. [draft] Minimise duplication of tasks and guidance associated with an area
 
+Where possible, minimise the number of tasks listed for each area. Group related activities into a single task where appropriate, and link to existing standards or guidance for information about how to complete them.
+
+The What to do when guidance should help users understand what they need to do, when and why, rather than duplicate detailed instructions or requirements covered elsewhere in DfE digital guidance, including the intranet and [Find and use standards](https://standards.education.gov.uk/)
