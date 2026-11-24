@@ -26,6 +26,6 @@ We keep all links within the same tab unless they open a doc, Teams channel or S
 [link to Teams address (opens in new tab, DfE Teams users only)](add link){new-tab}
 
 
-## Screengrab of example
+## Screengrab of example - buggy, being looked into
 
 <img width="728" height="73" alt="image" src="https://github.com/user-attachments/assets/71816e0b-e773-4398-aaab-5fd9272e370b" />
