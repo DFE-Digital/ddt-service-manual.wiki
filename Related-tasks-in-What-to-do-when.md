@@ -1,6 +1,6 @@
-## Initial purpose
+## Context to related tasks
 
-Related content on the righthand-side of Deliver good DfE services detailed guide pages takes a user to relevant related content. As per GDS style.
+Related content on the righthand-side of Deliver good DfE services Detailed guide pages take a user to relevant related content. 
 
 ### Screenshot of page example in Deliver good services Related content link
 
