@@ -4,6 +4,6 @@
 To enable users to know who to contact about content on a page, and which profession manages the content.
 
 ### Decision
-For consistency, we will publish content owners on each content page, for example, on detailed guides.
+For consistency, we will publish content owners on each content page in Deliver good DfE services (not What to do when), for example, on Detailed guides.
 
 We do not publish content owners on the higher level collection, as a collection could have multiple owners.
