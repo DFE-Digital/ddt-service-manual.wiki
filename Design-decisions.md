@@ -9,6 +9,8 @@
 
 [Content owners](https://github.com/DFE-Digital/ddt-service-manual/wiki/Content-owners)
 
+[Related tasks](https://github.com/DFE-Digital/ddt-service-manual/wiki/Related-tasks-in-What-to-do-when)
+
 ## Naming the service
 
 [Name of service](https://github.com/DFE-Digital/ddt-service-manual/wiki/Name-of-service)
