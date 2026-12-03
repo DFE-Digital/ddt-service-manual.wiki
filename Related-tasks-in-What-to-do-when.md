@@ -6,7 +6,7 @@ In the MVP of What to do when, we started adding related tasks and supporting gu
 
 ## Decision
 
-We saw [in research](https://lucid.app/lucidspark/3eaae723-689b-44d7-a561-6cd4599df114/edit?invitationId=inv_1ceecded-13a8-4930-be16-ab7070153aa6&page=0_0#)that users want to know:
+We saw [in research](https://lucid.app/lucidspark/3eaae723-689b-44d7-a561-6cd4599df114/edit?invitationId=inv_1ceecded-13a8-4930-be16-ab7070153aa6&page=0_0#) that users want to know:
 * what tasks are dependent on others
 * if there is an order for certain tasks to be done in 
 
