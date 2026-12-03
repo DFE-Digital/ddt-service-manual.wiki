@@ -19,7 +19,7 @@ We will:
 
 We will not:
 
-use Related tasks to add links to supporting guidance or other general content
+* use Related tasks to add links to supporting guidance or other general content
 
 ### Example of related tasks on a task page
 
