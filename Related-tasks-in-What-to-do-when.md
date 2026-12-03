@@ -10,7 +10,7 @@ We saw in [research](https://lucid.app/lucidspark/3eaae723-689b-44d7-a561-6cd459
 * what tasks are dependent on others
 * if there is an order for certain tasks to be done in 
 
-To support this, we'll use the existing Related content section to highlight related tasks instead. We'll rename the section **Related tasks** and use it to link to other tasks in What to do when, rather than general related content.
+To support this, we'll use the existing Related content section to highlight related tasks. We'll rename the section **Related tasks** and use it to link to other tasks in What to do when, rather than general related content.
 
 We will:
 
