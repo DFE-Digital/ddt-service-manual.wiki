@@ -1,19 +1,25 @@
 ## Context to related tasks
 
-Deliver good DfE services Detailed guide page content type take a user to relevant related content. For the MVP of What to do when, we started to add related tasks and related guidance to this section on the page.
+The Deliver good DfE services Detailed guides and Detailed guide pages feature a **Related content** section. This sits on the right hand side of the page and highlights other content that may be relevant to the page.
+
+In the MVP of What to do when, we started adding related tasks and supporting guidance to these pages.
 
 ## Decision
 
-We saw [in research](https://lucid.app/lucidspark/3eaae723-689b-44d7-a561-6cd4599df114/edit?invitationId=inv_1ceecded-13a8-4930-be16-ab7070153aa6&page=0_0#)that users want to know what tasks are dependent on others, or if there is an order for certain tasks to be done in. To support this, we will use 'Related content' as 'Related tasks'.
+We saw [in research](https://lucid.app/lucidspark/3eaae723-689b-44d7-a561-6cd4599df114/edit?invitationId=inv_1ceecded-13a8-4930-be16-ab7070153aa6&page=0_0#)that users want to know:
+* what tasks are dependent on others
+* if there is an order for certain tasks to be done in 
+
+To support this, we'll use the existing Related content section to highlight related tasks instead. We'll rename the section **Related tasks** and use it to link to other tasks in What to do when, rather than general related content.
 
 We will:
 
-- link to related tasks in What to do when on the righthand side of the page
-- add supporting guidance as links in content under the H2: How to do this section
+* use Related tasks to show links to related tasks
+* use the main page content under the How to do this heading to add links to supporting guidance
 
 We will not:
 
-- link to supporting guidance or content under the 'Related tasks' heading. 
+use Related tasks to add links to supporting guidance or other general content
 
 ### Example of related tasks on a task page
 
