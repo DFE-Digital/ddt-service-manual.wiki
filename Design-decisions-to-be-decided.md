@@ -8,7 +8,7 @@ Following a [design crit](https://lucid.app/lucidspark/67497970-977e-4f2e-b886-6
 
 
 
-### When to be specific to. manual in a heading - August 
+### When to be specific to [a manual] in a heading - August 
 
 Section landing pages need to be specific to link back to 'manual' types, for example, accessibility 
 
